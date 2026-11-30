@@ -3,8 +3,8 @@
   Istruzioni di installazione e primo avvio
 ========================================================
 
-Grazie per aver scelto GiSquare Circuiti (versione 1.1.0).
-Il programma è gratuito per studio, didattica e uso personale.
+Grazie per aver scelto GiSquare Circuiti (versione 1.3.0).
+Il programma si usa con una licenza d’uso gratuita (studio, didattica e uso personale).
 
 
 ------------------------------------------------
