@@ -15,12 +15,30 @@
 - Una verifica si può salvare anche se nel circuito non ci sono componenti a cui applicare un guasto: in quel caso si fa con le domande e la tabella delle misure.
 - Attenzione: una verifica con i guasti nuovi va aperta con la versione 1.3.0 o successiva (anche la versione web è già aggiornata).
 
+### Multimetro: ohmmetro, prova di continuità e prova diodi
+- Nel campo «Strumento» del multimetro ci sono tre misure nuove, da fare **a circuito spento** come al banco: **ohmmetro** (resistenza con quattro cifre, OL se il circuito è aperto), **prova di continuità** con cicalino (suona sotto 30 Ω) e **prova diodi** (caduta diretta, OL se il diodo è al contrario o interrotto).
+- Lo strumento misura con una sua piccola sorgente di prova (3 V, 1.5 mA): se ai puntali c'è tensione il display mostra «TENSIONE!» e la scheda Strumenti spiega di togliere l'alimentazione. I condensatori risultano aperti, i fusibili già fusi aperti, le lampade si misurano a freddo; i guasti della modalità verifica si vedono anche con l'ohmmetro.
+- Una resistenza si può misurare anche da sola sul foglio, senza massa né alimentazione.
+- Nuovo esempio «Ohmmetro e prova di continuità: misure a circuito spento» (85 esempi in tutto).
+
+### Verifiche: filo interrotto
+- Fra i guasti della verifica c'è il **filo interrotto**, in Elettronica e in Logica cablata: il docente preme «Filo interrotto: scegli il filo sullo schema…» e clicca il filo. Sullo schema dello studente il filo resta disegnato integro e l'elenco dei nodi nei risultati non lo rivela.
+- Lo studente indica il filo scegliendolo dall'elenco o cliccandolo sullo schema; i fili prendono il nome dai componenti ai loro capi (attraverso le giunzioni) e quelli con lo stesso nome sono numerati.
+- Una verifica con soli guasti, senza consegna né domande, apre comunque la scheda in cui lo studente indica i guasti trovati.
+
+### Tabella delle misure
+- La **pinza amperometrica** si legge con «Prendi dagli strumenti», come il multimetro; in Logica cablata si possono prendere sia la corrente sia il MAX (corrente di spunto).
+- In Logica cablata «Prendi dagli strumenti» legge correttamente anche il multimetro del quadro.
+
+### Copia dello schema come immagine
+- Pulsante **Copia** nel gruppo Foglio: copia lo schema negli appunti come immagine PNG (tratto scuro su fondo bianco, ritagliata attorno al circuito, risoluzione doppia), da incollare in Word, Documenti Google, una presentazione o il testo di una verifica. Con più componenti selezionati copia solo quella parte; con Maiusc+clic salva il file PNG.
+
 ### Interfaccia
 - Con il pannello Proprietà chiuso, sul bordo destro resta una linguetta «Proprietà» ben visibile: un clic lo riapre.
 - Chiudendo o riaprendo il pannello Proprietà la griglia di puntini copre sempre tutto il foglio (prima nella parte liberata i puntini sparivano finché non si spostava la vista).
 
 ### Guide
-- Manuale (capitoli sulla pinza amperometrica e sulla sonda di corrente) e guida per i docenti aggiornati alla 1.3.0.
+- Manuale (pinza amperometrica, sonda di corrente, ohmmetro e continuità, copia dello schema), guida per i docenti (filo interrotto e nuovi guasti) e guida rapida aggiornati alla 1.3.0.
 
 # GiSquare Circuiti 1.2.0
 Le novità nate dalla versione web e dalle prove in classe. Le stesse funzioni ci sono anche nella versione web.

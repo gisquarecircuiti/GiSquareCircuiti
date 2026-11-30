@@ -939,6 +939,10 @@ body.tool-wire #canvas, body.tool-wire #canvas *{cursor:url("data:image/svg+xml,
 .sym circle.jaw-grab { fill:transparent; stroke:none; cursor:grab; pointer-events:all; }
 .sym path.cable { fill:none; stroke-width:1.6; stroke-dasharray:none; opacity:.85; }
 
+/* multimetro in prova di continuità e ohmmetro su circuito alimentato */
+#canvas .beep { fill: none; stroke: #f5b301; stroke-width: 1.6; }
+#canvas .lcdtext.lcdwarn { fill: #ff6b6b; }
+
 /* versione web */
 #mcu-compile,#mcu-libs,.ab-upd{display:none!important}
 /* finestre strette: un messaggio lungo in basso si accorcia con i puntini invece di allargare la pagina */
