@@ -16,7 +16,7 @@
 - Attenzione: una verifica con i guasti nuovi va aperta con la versione 1.3.0 o successiva (anche la versione web è già aggiornata).
 
 ### Multimetro: ohmmetro, prova di continuità e prova diodi
-- Nel campo «Strumento» del multimetro ci sono tre misure nuove, da fare **a circuito spento** come al banco: **ohmmetro** (resistenza con quattro cifre, OL se il circuito è aperto), **prova di continuità** con cicalino (suona sotto 30 Ω) e **prova diodi** (caduta diretta, OL se il diodo è al contrario o interrotto).
+- Nel campo «Strumento» del multimetro ci sono tre misure nuove, da fare **a circuito spento** come al banco: **ohmmetro** (resistenza con quattro cifre, OL se il circuito è aperto), **prova di continuità** con cicalino (suona finché c'è continuità sotto 30 Ω; si può escludere lasciando solo il simbolo) e **prova diodi** (caduta diretta, OL se il diodo è al contrario o interrotto).
 - Lo strumento misura con una sua piccola sorgente di prova (3 V, 1.5 mA): se ai puntali c'è tensione il display mostra «TENSIONE!» e la scheda Strumenti spiega di togliere l'alimentazione. I condensatori risultano aperti, i fusibili già fusi aperti, le lampade si misurano a freddo; i guasti della modalità verifica si vedono anche con l'ohmmetro.
 - Una resistenza si può misurare anche da sola sul foglio, senza massa né alimentazione.
 - Nuovo esempio «Ohmmetro e prova di continuità: misure a circuito spento» (85 esempi in tutto).
@@ -29,6 +29,7 @@
 ### Tabella delle misure
 - La **pinza amperometrica** si legge con «Prendi dagli strumenti», come il multimetro; in Logica cablata si possono prendere sia la corrente sia il MAX (corrente di spunto).
 - In Logica cablata «Prendi dagli strumenti» legge correttamente anche il multimetro del quadro.
+- In Logica cablata la scheda **Strumenti** mostra dal vivo pinze e multimetri del quadro, con la corrente e il **MAX** della pinza e il pulsante **Azzera MAX**.
 
 ### Copia dello schema come immagine
 - Pulsante **Copia** nel gruppo Foglio: copia lo schema negli appunti come immagine PNG (tratto scuro su fondo bianco, ritagliata attorno al circuito, risoluzione doppia), da incollare in Word, Documenti Google, una presentazione o il testo di una verifica. Con più componenti selezionati copia solo quella parte; con Maiusc+clic salva il file PNG.
