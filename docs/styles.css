@@ -136,3 +136,15 @@ html{overflow-x:hidden}body{overflow-x:hidden}@supports(overflow:clip){html,body
 .footer-links{flex-wrap:wrap;justify-content:flex-end;row-gap:10px}
 @media (max-width:760px){.footer-main{grid-template-columns:1fr;gap:14px;padding:22px 0}.footer-links{justify-self:start;justify-content:flex-start}}
 #famiglia{margin-top:24px;border-top:1px solid var(--line)}
+
+.famiglia{padding-top:88px;padding-bottom:40px;border-top:1px solid var(--line);margin-top:24px}
+.famiglia h2{margin:14px 0 26px;font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.08;letter-spacing:-.02em}
+.famiglia h2 em{font-style:italic}
+.fam-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fam-grid a{position:relative;display:flex;flex-direction:column;gap:6px;padding:20px 44px 20px 20px;border:1px solid var(--line);border-radius:10px;background:#fff;transition:border-color .2s,transform .2s}
+.fam-grid a:hover{border-color:#6dc8ff;transform:translateY(-2px)}
+.fam-grid b{font-size:16px}.fam-grid span{font-size:13.5px;line-height:1.5;color:#3c4a5e}
+.fam-grid i{position:absolute;right:16px;top:16px;font-style:normal;color:#2c6aa8}
+.fam-beta{font-style:normal;font-size:10px;letter-spacing:.1em;padding:2px 7px;border-radius:99px;background:#fff3d6;color:#8a5a00;border:1px solid #f0d9a0;vertical-align:2px}
+.fam-all{margin:18px 0 0;font-size:14px}.fam-all a{color:#2c6aa8;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.fam-grid{grid-template-columns:1fr}.famiglia{padding-top:64px}.famiglia h2{font-size:32px}}
