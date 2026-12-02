@@ -1,3 +1,28 @@
+# Note di versione – GiSquare Circuiti 1.3.2
+
+## Novità rispetto alla 1.3.1
+
+### Trasformatori nell'ambiente Elettronica
+- Sul simbolo del trasformatore ideale, del trasformatore reale (dati di targa) e di quello a presa centrale compaiono le scritte **PRIM.** (primario, a sinistra) e **SEC.** (secondario, a destra), che ruotano insieme al componente: la rete o il generatore vanno sul lato PRIM. Le descrizioni dei componenti lo ricordano.
+
+### Correzioni
+- **Nomi dei nodi dopo il cambio di circuito**: aprendo un esempio o un circuito diverso (o creando un circuito nuovo) non restano più i nomi dei nodi e l'evidenziazione del circuito precedente, che in alcuni casi facevano apparire un errore.
+- Nessun altro cambiamento: i circuiti salvati si aprono come prima. Anche la versione web è già aggiornata.
+
+---
+
+# Note di versione – GiSquare Circuiti 1.3.1
+
+## Novità rispetto alla 1.3.0
+
+### Logica cablata: trasformatore monofase
+- Sul simbolo del trasformatore compaiono le scritte **PRIM.** (primario) e **SEC.** (secondario), che ruotano insieme al simbolo: ruotandolo di 90° il primario passa dall'altra parte, e la scritta evita di collegare la rete al lato sbagliato.
+- Se la tensione di rete arriva sul lato SEC. compare un avviso: «la tensione di rete è sul lato SEC. del trasformatore. Il primario (PRIM.) è l'altro lato: ruota il componente o scambia i collegamenti».
+- La descrizione del componente spiega che la rete va sempre sul lato PRIM.
+- Nessun altro cambiamento: i circuiti salvati si aprono come prima. Anche la versione web è già aggiornata.
+
+---
+
 # Note di versione – GiSquare Circuiti 1.3.0
 
 ## Novità rispetto alla 1.2.0
@@ -105,3 +130,5 @@ Prima versione stabile del programma. Grazie a tutti i docenti e gli studenti ch
 
 ## Segnalare un problema
 Scrivi a gisquare.circuiti@gmail.com oppure apri una segnalazione (Issue) sulla pagina GitHub del programma. Descrivi cosa hai fatto, cosa ti aspettavi e cosa è successo; se puoi allega il file .gsq del circuito. **Non inviare dati personali di studenti** (nomi, voti) nelle segnalazioni.
+
+(Nota di sviluppo, 01/12/2026) Trasformatore monofase della logica cablata: sul simbolo compaiono le scritte PRIM. e SEC.; se la rete è sul lato SEC. compare l'avviso «la tensione di rete è sul lato SEC. del trasformatore…». Già nei sorgenti (src/renderer/wired-ui.js, src/wired.js): va nella prossima versione installabile.
